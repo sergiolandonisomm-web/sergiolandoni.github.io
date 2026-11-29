@@ -6,9 +6,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sergiolandoni.com.ar/en/" />
-    <lastmod>2026-11-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/</loc>
@@ -17,8 +15,6 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sergiolandoni.com.ar/en/" />
     <lastmod>2026-10-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pt/</loc>
@@ -27,26 +23,18 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sergiolandoni.com.ar/en/" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/experiencias-vino-patagonia.html</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/servicios.html</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/prensa.html</loc>
-    <lastmod>2026-11-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/blog.html</loc>
@@ -54,20 +42,14 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/blog.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/blog.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vino-a-la-montana-2026-san-martin-de-los-andes.html</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/embajador-vino-funcion-representacion-territorio.html</loc>
     <lastmod>2026-09-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pinot-noir-neuquen.html</loc>
@@ -75,137 +57,96 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/neuquen-pinot-noir.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/pinot-noir-neuquen.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vinos-chubut-patagonia.html</loc>
     <lastmod>2026-09-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/quesos-vinos-neuquen.html</loc>
     <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vino-a-la-montana-ruta-vino-patagonia-san-martin-de-los-andes.html</loc>
     <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/dia-internacional-pinot-noir-neuquen-2026.html</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/guia-vino-neuquino.html</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/guia-vino-neuquino.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/guia-vinhos-neuquen.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/sommelier-de-territorio.html</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vino-y-territorio.html</loc>
     <lastmod>2026-04-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/zonas-vitivinicolas-neuquen.html</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/zonas-vitivinicolas-neuquen.html" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/neuquen-wine-regions-patagonia.html" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/neuquen-wine-regions-patagonia.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/regioes-vitivinicolas-neuquen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sergiolandoni.com.ar/zonas-vitivinicolas-neuquen.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vino-patagonico-regiones-y-paisajes.html</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vinos-neuquen-vinos-negocios-2026.html</loc>
     <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/patagonia-vino-cuenta-historias.html</loc>
     <lastmod>2026-05-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vino-neuquino-identidad-propia.html</loc>
     <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vino-lago-puelo-patagonia-comarca-andina.html</loc>
     <lastmod>2026-04-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/consumo-vino-argentina-cambio.html</loc>
     <lastmod>2026-04-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/sommeliers-patagonia.html</loc>
     <lastmod>2026-04-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vendimia-neuquina-2026-vino-territorio-neuquen.html</loc>
     <lastmod>2026-03-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/referentes-vino-neuquen.html</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/referentes-vino-neuquen.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/referentes-vinho-neuquen.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vino-regional-patagonia-gastronomia.html</loc>
     <lastmod>2026-02-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vino-neuquino-gastronomia-experiencias-territorio.html</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/vino-neuquino-gastronomia-experiencias-territorio.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/vinhos-neuquen-gastronomia.html" />
     <lastmod>2026-05-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/norte-neuquino-territorio-vino.html</loc>
     <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/blog.html</loc>
@@ -213,32 +154,22 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/blog.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/blog.html" />
     <lastmod>2026-11-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/international-wine-writing.html</loc>
     <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/chubut-wine-patagonia.html</loc>
     <lastmod>2026-09-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/patagonia-wine-experiences.html</loc>
     <lastmod>2026-05-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/patagonia-wine-stories-territory-based-sommelier.html</loc>
     <lastmod>2026-05-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/neuquen-pinot-noir.html</loc>
@@ -246,29 +177,18 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/neuquen-pinot-noir.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/pinot-noir-neuquen.html" />
     <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/neuquen-wine-regions-patagonia.html</loc>
-    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/zonas-vitivinicolas-neuquen.html" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/neuquen-wine-regions-patagonia.html" />
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/regioes-vitivinicolas-neuquen.html" />
     <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/patagonian-wine-regions-landscape-argentina.html</loc>
     <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/en/territory-based-sommelier.html</loc>
     <lastmod>2026-04-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pt/blog.html</loc>
@@ -276,16 +196,12 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/blog.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/blog.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pt/guia-vinhos-neuquen.html</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/guia-vino-neuquino.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/guia-vinhos-neuquen.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pt/pinot-noir-neuquen.html</loc>
@@ -293,44 +209,60 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/neuquen-pinot-noir.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/pinot-noir-neuquen.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pt/regioes-vitivinicolas-neuquen.html</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/zonas-vitivinicolas-neuquen.html" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/neuquen-wine-regions-patagonia.html" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/neuquen-wine-regions-patagonia.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/regioes-vitivinicolas-neuquen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sergiolandoni.com.ar/zonas-vitivinicolas-neuquen.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pt/vinhos-neuquen-gastronomia.html</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/vino-neuquino-gastronomia-experiencias-territorio.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/vinhos-neuquen-gastronomia.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pt/referentes-vinho-neuquen.html</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/referentes-vino-neuquen.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/referentes-vinho-neuquen.html" />
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pt/vinhos-neuquen-brasil.html</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/pt/a-patagonia-tambem-cabe-em-uma-taca.html</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://sergiolandoni.com.ar/neuquen-wine-regions-patagonia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/zonas-vitivinicolas-neuquen.html" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/neuquen-wine-regions-patagonia.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/regioes-vitivinicolas-neuquen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sergiolandoni.com.ar/zonas-vitivinicolas-neuquen.html" />
+    <lastmod>2026-05-07</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiolandoni.com.ar/neuquen-wine-paris-2026.html</loc>
+    <lastmod>2026-02-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiolandoni.com.ar/ruta-vino-neuquino-san-martin-de-los-andes.html</loc>
+    <lastmod>2026-03-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiolandoni.com.ar/vino-neuquino-amplia-su-mapa.html</loc>
+    <lastmod>2026-03-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiolandoni.com.ar/wine-bar-michel-rolland-bariloche.html</loc>
+    <lastmod>2026-02-03</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiolandoni.com.ar/privacidad.html</loc>
   </url>
 </urlset>
