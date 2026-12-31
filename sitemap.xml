@@ -41,7 +41,7 @@
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sergiolandoni.com.ar/blog.html" />
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://sergiolandoni.com.ar/en/blog.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sergiolandoni.com.ar/pt/blog.html" />
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/vino-a-la-montana-2026-san-martin-de-los-andes.html</loc>
@@ -264,5 +264,9 @@
   </url>
   <url>
     <loc>https://sergiolandoni.com.ar/privacidad.html</loc>
+  </url>
+  <url>
+    <loc>https://sergiolandoni.com.ar/vesper-martini-dukes-bar-londres.html</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>
